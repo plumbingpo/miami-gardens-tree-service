@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://miamigardenstreeservice.com/sitemap.xml
